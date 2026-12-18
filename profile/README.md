@@ -29,6 +29,13 @@
   </picture>
 </a>
 
+<a href="https://omen.agenticslabs.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-omen-dark.svg">
+    <img alt="03 Omen. An open source engine for building language models that run inside a Solana program. Enter Omen at omen.agenticslabs.xyz." src="assets/project-omen-light.svg" width="100%">
+  </picture>
+</a>
+
 <br>
 <br>
 
@@ -38,4 +45,6 @@
   <a href="https://usequantx.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-quantx-dark.svg"><img alt="QuantX" src="assets/link-quantx-light.svg" height="40"></picture></a>
   &nbsp;
   <a href="https://lurensic.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-lurensic-dark.svg"><img alt="Lurensic" src="assets/link-lurensic-light.svg" height="40"></picture></a>
+  &nbsp;
+  <a href="https://omen.agenticslabs.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-omen-dark.svg"><img alt="Omen" src="assets/link-omen-light.svg" height="40"></picture></a>
 </p>

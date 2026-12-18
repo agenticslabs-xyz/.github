@@ -167,6 +167,12 @@ const SOFTWARE = [
     domain: 'lurensic.com',
     desc: 'The Lurensic engine is your first layer of protection against weaponised AI pentest tools.',
   },
+  {
+    id: 'omen',
+    name: 'Omen',
+    domain: 'omen.agenticslabs.xyz',
+    desc: 'An open source engine for building language models that run inside a Solana program.',
+  },
 ];
 SOFTWARE.forEach((p, i) => {
   const n = String(i + 1).padStart(2, '0');
@@ -226,6 +232,7 @@ function pill(name, label, filled) {
 pill('link-website', 'AGENTICSLABS.XYZ', true);
 pill('link-quantx', 'QUANTX', false);
 pill('link-lurensic', 'LURENSIC', false);
+pill('link-omen', 'OMEN', false);
 
 // ---------- banner, light and dark ----------
 const src = PNG.sync.read(fs.readFileSync(BANNER_SRC));
